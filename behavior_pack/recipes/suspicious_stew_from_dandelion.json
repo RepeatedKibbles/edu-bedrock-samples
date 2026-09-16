@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 {
   "format_version": "1.12",
   "minecraft:recipe_shapeless": {
@@ -27,3 +28,35 @@
     }
   }
 }
+=======
+{
+  "format_version": "1.26.50",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "minecraft:suspicious_stew_from_dandelion"
+    },
+    "tags": ["crafting_table"],
+    "ingredients": [
+      {
+        "tag": "minecraft:mushrooms_for_stew"
+      },
+      {
+        "tag": "minecraft:mushrooms_for_stew"
+      },
+      {
+        "item": "minecraft:bowl"
+      },
+      {
+        "item": "minecraft:dandelion"
+      }
+    ],
+    "unlock": {
+      "context": "None"
+    },
+    "result": {
+      "item": "minecraft:suspicious_stew",
+      "data": 5
+    }
+  }
+}
+>>>>>>> 46ba6ea985fb5a92d79a9419198f10dda14c199d

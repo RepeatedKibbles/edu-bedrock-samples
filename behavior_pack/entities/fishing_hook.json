@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 {
   "format_version": "1.26.0",
   "minecraft:entity": {
@@ -56,3 +57,69 @@
     }
   }
 }
+=======
+{
+  "format_version": "1.26.50",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "minecraft:fishing_hook",
+      "is_summonable": false,
+      "is_spawnable": false
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": [
+          "projectile",
+          "fishing_hook"
+        ]
+      },
+      "minecraft:collision_box": {
+        "height": 0.15,
+        "width": 0.15
+      },
+      "minecraft:conditional_bandwidth_optimization": {
+        "default_values": {
+          "max_dropped_ticks": 7,
+          "max_optimized_distance": 80.0,
+          "use_motion_prediction_hints": true
+        }
+      },
+      "minecraft:dimension_bound": {},
+      "minecraft:loot": {
+        "table": "loot_tables/gameplay/fishing.json"
+      },
+      "minecraft:physics": {},
+      "minecraft:projectile": {
+        "on_hit": {
+          "stick_in_ground": {}
+        },
+        "isolated_physics": false
+      },
+      "minecraft:pushable_by_block": {},
+      "minecraft:transient": {}
+    },
+    "component_groups": {
+      "loot_jungle": {
+        "minecraft:loot": {
+          "table": "loot_tables/gameplay/jungle_fishing.json"
+        }
+      }
+    },
+    "events": {
+      "minecraft:entity_spawned": {
+        "sequence": [
+          {
+            "filters": {
+              "test": "is_biome",
+              "value": "jungle"
+            },
+            "add": {
+              "component_groups": ["loot_jungle"]
+            }
+          }
+        ]
+      }
+    }
+  }
+}
+>>>>>>> 46ba6ea985fb5a92d79a9419198f10dda14c199d
