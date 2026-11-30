@@ -13076,3 +13076,6 @@ server.starting=Server wordt gestart
 server.stopping=Server wordt gestopt
 chatlogging.title=Chatlogboek
 chatlogging.description=Chatberichten kunnen door je school of organisatie worden gecontroleerd of beoordeeld. Wees respectvol, wees behulpzaam en veel plezier met bouwen!
+websocket.title=Websocket-serververzoek
+websocket.description=Je staat op het punt verbinding te maken met een server op %s waarmee Minecraft-opdrachten kunnen worden uitgevoerd alsof jij het bent. Vertrouw je deze server en wil je doorgaan?
+websocket.button.accept=Ik vertrouw deze server

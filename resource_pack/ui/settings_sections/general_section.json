@@ -10876,6 +10876,27 @@
           "$option_enabled_binding_name": "#dev_education_env_dropdown_enabled",
           "$dropdown_scroll_content_size": [ "100%", "200%" ]
         }
+      },
+      {
+        "edu_partner_data_export_label": {
+          "type": "label",
+          "text": "Export Partner Data JSON files (only available in a world)",
+          "size": [ "100%", "default" ],
+          "color": "$body_text_color"
+        }
+      },
+      {
+        "edu_partner_data_export_button@settings_common.action_button": {
+          "$pressed_button_name": "button.edu_partner_data_export",
+          "$button_text": "Export",
+          "size": [ "100%", 30 ],
+          "bindings": [
+            {
+              "binding_name": "#edu_partner_data_export_enabled",
+              "binding_name_override": "#enabled"
+            }
+          ]
+        }
       }
     ]
   },

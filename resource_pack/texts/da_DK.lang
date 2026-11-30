@@ -13076,3 +13076,6 @@ server.starting=Server startes
 server.stopping=Server stoppes
 chatlogging.title=Chatlogning
 chatlogging.description=Chatbeskeder kan overvåges eller kontrolleres af din skole eller organisation. Vær respektfuld, vær hjælpsom, og hav det sjovt med at bygge!
+websocket.title=Websocket-serverforespørgsel
+websocket.description=Du er ved at oprette forbindelse til en server på %s, hvilket vil tillade den at køre Minecraft-kommandoer, som om det var dig. Stoler du på denne server og ønsker du at fortsætte?
+websocket.button.accept=Jeg stoler på denne server

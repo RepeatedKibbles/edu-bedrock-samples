@@ -13076,3 +13076,6 @@ server.starting=Uruchamianie serwera
 server.stopping=Wyłączanie serwera
 chatlogging.title=Zapisywanie czatu
 chatlogging.description=Wiadomości na czacie mogą być monitorowane lub przeglądane przez twoją szkołę lub organizację. Okazuj szacunek innym, pomagaj i baw się dobrze!
+websocket.title=Żądanie serwera WebSocket
+websocket.description=Zamierzasz połączyć się z serwerem pod adresem %s, który będzie mógł wykonywać polecenia gry Minecraft w twoim imieniu. Czy ufasz temu serwerowi i chcesz kontynuować?
+websocket.button.accept=Ufam temu serwerowi

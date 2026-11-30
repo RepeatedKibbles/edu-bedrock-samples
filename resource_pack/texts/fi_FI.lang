@@ -13076,3 +13076,6 @@ server.starting=Aloituspalvelin
 server.stopping=Pysäytetään palvelinta
 chatlogging.title=Chattien kirjaaminen
 chatlogging.description=Koulusi tai organisaatiosi voi valvoa ja tarkastella chattiviestejä. Käyttäydy kunnolla, auta muita ja pidä hauskaa rakentelun parissa!
+websocket.title=Websocket-palvelinpyyntö
+websocket.description=Olet muodostamassa yhteyttä palvelimeen osoitteessa %s, mikä antaa sille oikeuden suorittaa Minecraft-komentoja puolestasi. Luotatko tähän palvelimeen ja haluatko jatkaa?
+websocket.button.accept=Luotan tähän palvelimeen

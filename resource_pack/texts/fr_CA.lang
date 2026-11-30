@@ -13076,3 +13076,6 @@ server.starting=Démarrage du serveur
 server.stopping=Arrêt du serveur
 chatlogging.title=Connexion au chat
 chatlogging.description=Les messages du chat peuvent être surveillés ou examinés par votre école ou votre organisation. Soyez respectueux, serviable et amusez-vous à construire!
+websocket.title=Requête du serveur WebSocket
+websocket.description=Vous vous apprêtez à vous connecter à un serveur %s, ce qui lui permet d’exécuter des commandes Minecraft comme s’il s’agissait de vous. Souhaitez-vous faire confiance à ce serveur et poursuivre?
+websocket.button.accept=Je fais confiance à ce serveur

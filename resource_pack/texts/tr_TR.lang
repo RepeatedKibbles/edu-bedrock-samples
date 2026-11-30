@@ -13076,3 +13076,6 @@ server.starting=Sunucu Başlatılıyor
 server.stopping=Sunucu Durduruluyor
 chatlogging.title=Sohbet Günlüğü
 chatlogging.description=Sohbet mesajları okulunuz veya kuruluşunuz tarafından izlenebilir veya incelenebilir. Saygılı olun, yardımsever olun ve inşa ederken eğlenin!
+websocket.title=Websocket Sunucu İsteği
+websocket.description=Minecraft komutlarının sizin tarafınızdan veriliyormuş gibi çalıştırılmasını sağlayan bir %s sunucusuna bağlanmak üzeresiniz. Bu sunucuya güveniyor ve devam etmek istiyor musunuz?
+websocket.button.accept=Bu sunucuya güveniyorum

@@ -13076,3 +13076,6 @@ server.starting=Iniciando o Servidor
 server.stopping=Parando o Servidor
 chatlogging.title=Registro do Bate-papo
 chatlogging.description=As mensagens do bate-papo podem ser monitoradas ou revisadas pela sua escola ou organização. Tenha respeito, seja útil e divirta-se construindo!
+websocket.title=Solicitação do Servidor Websocket
+websocket.description=Você está prestes a se conectar a um servidor em %s, o que permitirá que ele execute comandos do Minecraft como se fosse você. Você confia neste servidor e deseja continuar?
+websocket.button.accept=Confio neste servidor

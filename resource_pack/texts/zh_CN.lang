@@ -13076,3 +13076,6 @@ server.starting=启动服务器
 server.stopping=停止服务器
 chatlogging.title=聊天记录
 chatlogging.description=聊天内容可能会被你的学校或所在组织监控或审查。请保持礼貌、乐于助人，并享受建造的乐趣！
+websocket.title=Websocket 服务器请求
+websocket.description=你即将连接到位于%s的服务器，连接后，该服务器将能够以你的身份执行《Minecraft》命令。你是否信任此服务器并希望继续？
+websocket.button.accept=我信任此服务器

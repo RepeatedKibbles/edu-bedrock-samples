@@ -13076,3 +13076,6 @@ server.starting=Kiszolgáló indítása folyamatban
 server.stopping=Kiszolgáló leállítása folyamatban
 chatlogging.title=Csevegőnaplózás
 chatlogging.description=Előfordulhat, hogy a csevegőüzeneteket az iskolád vagy a szervezeted figyeli vagy ellenőrzi. Mindig légy tiszteletteljes és segítőkész. Jó építkezést kívánunk!
+websocket.title=Websocket-szerverkérés
+websocket.description=Hamarosan csatlakozol egy szerverhez itt: %s, amely lehetővé teszi a Minecraft-parancsok futtatását a te nevedben. Megbízol ebben a szerverben, és szeretnéd folytatni?
+websocket.button.accept=Megbízom a szerverben

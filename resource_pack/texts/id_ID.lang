@@ -13076,3 +13076,6 @@ server.starting=Memulai Server
 server.stopping=Menghentikan Server
 chatlogging.title=Pencatatan Log Obrolan
 chatlogging.description=Pesan obrolan dapat dipantau atau ditinjau oleh sekolah atau organisasimu. Bersikaplah sopan, saling membantu, dan selamat membangun!
+websocket.title=Permintaan server websocket
+websocket.description=Kamu akan terhubung ke server di %s yang memungkinkan server tersebut menjalankan perintah Minecraft seolah-olah itu adalah kamu. Apakah kamu mempercayai server ini dan ingin melanjutkan?
+websocket.button.accept=Saya percaya server ini

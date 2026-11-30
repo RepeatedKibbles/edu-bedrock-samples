@@ -13076,3 +13076,6 @@ server.starting=正在啟動伺服器
 server.stopping=正在停止伺服器
 chatlogging.title=聊天記錄
 chatlogging.description=聊天訊息可能會受到你的學校或組織監控與審查。請保持禮貌、互相協助，並盡情享受建造的樂趣！
+websocket.title=WebSocket 伺服器請求
+websocket.description=你即將連線至位於 %s 的伺服器，並允許它以你的身分執行 Minecraft 指令。你信任這個伺服器並想繼續嗎？
+websocket.button.accept=我信任此伺服器

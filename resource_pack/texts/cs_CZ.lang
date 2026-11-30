@@ -13076,3 +13076,6 @@ server.starting=Spouštím server
 server.stopping=Vypínám server
 chatlogging.title=Přihlašování k chatu
 chatlogging.description=Zprávy v chatu mohou být monitorovány nebo kontrolovány vaší školou nebo organizací. Buďte ohleduplní, buďte nápomocní a bavte se při stavění!
+websocket.title=Serverový požadavek protokolu WebSocket
+websocket.description=Chystáte se připojit k serveru na adrese %s, což mu umožní spouštět příkazy Minecraftu, jako byste je spouštěli přímo vy. Důvěřujete tomuto serveru a chcete pokračovat?
+websocket.button.accept=Důvěřuji tomuto serveru

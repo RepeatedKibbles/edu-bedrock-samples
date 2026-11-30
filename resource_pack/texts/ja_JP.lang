@@ -13076,3 +13076,6 @@ server.starting=サーバーを起動中
 server.stopping=サーバーを停止中
 chatlogging.title=チャット ログの記録
 chatlogging.description=チャット メッセージは、学校または組織によって監視または確認される場合があります。礼儀正しく、助け合いながら、建築を楽しみましょう!
+websocket.title=Websocket サーバー リクエスト
+websocket.description=%s でサーバーに接続しようとしています。これにより、そのサーバーはあなたと同じように Minecraft のコマンドを実行できるようになります。このサーバーを信頼し、続行しますか？
+websocket.button.accept=このサーバーを信頼する
